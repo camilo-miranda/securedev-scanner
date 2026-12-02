@@ -68,7 +68,7 @@ def main():
 
         semgrep = run_tool(
             "semgrep",
-            ["semgrep", "scan", "--config", "auto", "--json", "--metrics=off",
+            ["semgrep", "scan", "--config", "p/default", "--json", "--metrics=off",
              "--exclude", ".git", str(project)],
             project, results_dir / "semgrep.json"
         )

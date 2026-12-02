@@ -82,7 +82,7 @@ def main():
             "gitleaks",
             ["gitleaks", "dir", str(project), "--report-format", "json",
              "--report-path", str(results_dir / "gitleaks.json"), "--no-banner"],
-            project, results_dir / "gitleaks.stdout.json"
+            project, results_dir / "gitleaks.json"
         )
 
         report = {

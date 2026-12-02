@@ -124,6 +124,14 @@ jobs:
           fi
       
 
+      - name: Guardar archivos generados de las herramientas
+        uses: actions/upload-artifact@v4
+        with:
+          name: archivos-generados-herramientas-${{ inputs.audit_id }}
+          path: output/raw/
+          retention-days: 7
+      
+
       - name: Publicar informe como Artifact
         if: always()
         uses: actions/upload-artifact@v4
